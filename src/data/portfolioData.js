@@ -77,6 +77,7 @@ export const portfolioData = {
       },
       statusNote: "Local AI showcase: Configured for on-premises Ollama inference to maintain data privacy.",
       technologies: ["Ollama (Local LLM)", "Python", "Streamlit", "Conversational AI", "Healthcare Tech", "State Logic"],
+      liveUrl: "https://chatbotmedcare-mua4ermppkjaen8dukukqf.streamlit.app",
       githubUrl: "https://github.com"
     },
     {

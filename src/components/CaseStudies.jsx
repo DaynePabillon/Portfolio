@@ -86,6 +86,20 @@ export default function CaseStudies() {
                     {study.tagline}
                   </p>
                 </div>
+
+                {study.liveUrl && (
+                  <div className="flex items-center gap-3 shrink-0">
+                    <a
+                      href={study.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 text-xs font-bold transition-colors shadow-sm"
+                    >
+                      <span>Live Demo</span>
+                      <ExternalLink className="w-3.5 h-3.5" />
+                    </a>
+                  </div>
+                )}
               </div>
 
               {/* Case Study Content Grid */}
